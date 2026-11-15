@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SASS FA9 Real Estate v1.0</title>
+
+  <!-- Thẻ style trong thẻ head theo yêu cầu subTask 1 -->
+  <style>
+    /* SASS FA9 Real Estate Stylesheet injected via Webpack Bundle */
+  </style>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ionicons CDN -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Overlay for mobile drawer -->
+  <div class="overlay" data-overlay></div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+
+    <!-- Header Top -->
+    <div class="header-top">
+      <div class="container">
+
+        <ul class="header-top-list">
+          <li>
+            <a href="mailto:info@homeverse.com" class="header-top-link">
+              <ion-icon name="mail-outline"></ion-icon>
+              <span>info@homeverse.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="header-top-link">
+              <ion-icon name="location-outline"></ion-icon>
+              <address>15/A, Nest Tower, NYC</address>
+            </a>
+          </li>
+        </ul>
+
+        <div class="header-top-right">
+          <ul class="header-top-social-list">
+            <li><a href="#" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li><a href="#" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a></li>
+            <li><a href="#" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            <li><a href="#" aria-label="Pinterest"><ion-icon name="logo-pinterest"></ion-icon></a></li>
+          </ul>
+
+          <button class="header-top-btn">Add Listing</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Header Bottom / Navigation -->
+    <div class="header-bottom">
+      <div class="container">
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.png" alt="Homeverse logo">
+        </a>
+
+        <nav class="navbar" data-navbar>
+          <ul class="navbar-list">
+            <li><a href="#home" class="navbar-link active">Home</a></li>
+            <li><a href="#about" class="navbar-link">About</a></li>
+            <li><a href="#service" class="navbar-link">Service</a></li>
+            <li><a href="#property" class="navbar-link">Property</a></li>
+            <li><a href="#blog" class="navbar-link">Blog</a></li>
+            <li><a href="#contact" class="navbar-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="header-actions-btn" aria-label="Search">
+            <ion-icon name="search-outline"></ion-icon>
+          </button>
+          <button class="header-actions-btn" aria-label="Profile">
+            <ion-icon name="person-outline"></ion-icon>
+          </button>
+          <button class="header-actions-btn" aria-label="Cart">
+            <ion-icon name="cart-outline"></ion-icon>
+          </button>
+          <button class="header-actions-btn nav-toggle-btn" data-nav-toggle-btn aria-label="Toggle navigation">
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+      <div class="container">
+
+        <div class="hero-content">
+          <div class="hero-badge">
+            <ion-icon name="home-outline"></ion-icon>
+            <span>Real Estate Agency</span>
+          </div>
+
+          <h1 class="hero-title">Find Your Dream House By Us</h1>
+
+          <p class="hero-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+          </p>
+
+          <button class="hero-btn">Make An Enquiry</button>
+        </div>
+
+        <figure class="hero-banner">
+          <img src="./assets/images/hero-banner.png" alt="Modern house model 3D illustration">
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+      <div class="container">
+
+        <figure class="about-banner">
+          <img src="./assets/images/about-banner-1.png" alt="Modern interior design" class="about-img-main">
+          <img src="./assets/images/about-banner-2.jpg" alt="Living room sofa" class="about-img-sub">
+        </figure>
+
+        <div class="about-content">
+          <div class="about-badge">
+            <span>About Us</span>
+          </div>
+
+          <h2 class="about-title">The Leading Real Estate Rental Marketplace.</h2>
+
+          <p class="about-text">
+            Over 39,000 people work for us in more than 70 countries all over the This breadth of global coverage, combined with specialist services
+          </p>
+
+          <ul class="about-list">
+            <li class="about-item">
+              <div class="item-icon">
+                <ion-icon name="home-outline"></ion-icon>
+              </div>
+              <span class="item-text">Smart Home Design</span>
+            </li>
+
+            <li class="about-item">
+              <div class="item-icon">
+                <ion-icon name="leaf-outline"></ion-icon>
+              </div>
+              <span class="item-text">Beautiful Scene Around</span>
+            </li>
+
+            <li class="about-item">
+              <div class="item-icon">
+                <ion-icon name="wine-outline"></ion-icon>
+              </div>
+              <span class="item-text">Exceptional Lifestyle</span>
+            </li>
+
+            <li class="about-item">
+              <div class="item-icon">
+                <ion-icon name="shield-checkmark-outline"></ion-icon>
+              </div>
+              <span class="item-text">Complete 24/7 Security</span>
+            </li>
+          </ul>
+
+          <div class="about-quote">
+            <p>"Enimad minim veniam quis nostrud exercitation llamco laboris. Lorem ipsum dolor sit amet"</p>
+          </div>
+
+          <button class="about-btn">OUR SERVICES</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== OUR MAIN FOCUS (SERVICE) SECTION ========== -->
+    <section class="service" id="service">
+      <div class="container">
+
+        <div class="service-badge">
+          <span>Our Services</span>
+        </div>
+
+        <h2 class="service-title">Our Main Focus</h2>
+
+        <div class="service-list">
+
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="card-icon">
+              <img src="./assets/images/service-1.png" alt="Buy a home service icon">
+            </div>
+            <h3 class="card-title">Buy a home</h3>
+            <p class="card-text">
+              over 1 million+ homes for sale available on the website, we can match you with a house you will want to call home.
+            </p>
+            <a href="#property" class="card-link">
+              <span>Find A Home</span>
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card">
+            <div class="card-icon">
+              <img src="./assets/images/service-2.png" alt="Rent a home service icon">
+            </div>
+            <h3 class="card-title">Rent a home</h3>
+            <p class="card-text">
+              over 1 million+ homes for sale available on the website, we can match you with a house you will want to call home.
+            </p>
+            <a href="#property" class="card-link">
+              <span>Find A Home</span>
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="card-icon">
+              <img src="./assets/images/service-3.png" alt="Sell a home service icon">
+            </div>
+            <h3 class="card-title">Sell a home</h3>
+            <p class="card-text">
+              over 1 million+ homes for sale available on the website, we can match you with a house you will want to call home.
+            </p>
+            <a href="#property" class="card-link">
+              <span>Find A Home</span>
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== FEATURED LISTINGS (PROPERTY) SECTION ========== -->
+    <section class="property" id="property">
+      <div class="container">
+
+        <h2 class="property-title">Featured Listings</h2>
+
+        <div class="property-list">
+
+          <!-- Property Card 1 -->
+          <div class="property-card">
+            <div class="card-banner">
+              <img src="./assets/images/property-1.jpg" alt="New Apartment Nice View">
+              <span class="card-badge green">FOR RENT</span>
+              <div class="banner-actions">
+                <span class="location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  <span>Belmont Gardens, Chicago</span>
+                </span>
+                <span class="media-count">
+                  <span><ion-icon name="camera-outline"></ion-icon> 4</span>
+                  <span><ion-icon name="film-outline"></ion-icon> 2</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="card-content">
+              <div class="card-price">
+                $34,900<span>/Month</span>
+              </div>
+              <h3 class="card-title">New Apartment Nice View</h3>
+              <p class="card-text">
+                Beautiful Huge 1 Family House In Heart Of Westbury. Newly Renovated With New Wood
+              </p>
+
+              <ul class="card-list">
+                <li class="card-item">
+                  <strong>3</strong>
+                  <span>Bedrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>2</strong>
+                  <span>Bathrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>3450</strong>
+                  <span>Square Ft</span>
+                </li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="card-author">
+                  <figure class="author-avatar">
+                    <img src="./assets/images/author.jpg" alt="William Seklo avatar">
+                  </figure>
+                  <div>
+                    <h4 class="author-name">William Seklo</h4>
+                    <span class="author-title">Estate Agents</span>
+                  </div>
+                </div>
+
+                <div class="card-actions">
+                  <button class="card-actions-btn" aria-label="Expand image"><ion-icon name="resize-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Favorite"><ion-icon name="heart-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Share"><ion-icon name="add-circle-outline"></ion-icon></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Property Card 2 -->
+          <div class="property-card">
+            <div class="card-banner">
+              <img src="./assets/images/property-2.jpg" alt="Modern Apartments">
+              <span class="card-badge orange">FOR SALES</span>
+              <div class="banner-actions">
+                <span class="location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  <span>Belmont Gardens, Chicago</span>
+                </span>
+                <span class="media-count">
+                  <span><ion-icon name="camera-outline"></ion-icon> 4</span>
+                  <span><ion-icon name="film-outline"></ion-icon> 2</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="card-content">
+              <div class="card-price">
+                $34,900<span>/Month</span>
+              </div>
+              <h3 class="card-title">Modern Apartments</h3>
+              <p class="card-text">
+                Beautiful Huge 1 Family House In Heart Of Westbury. Newly Renovated With New Wood
+              </p>
+
+              <ul class="card-list">
+                <li class="card-item">
+                  <strong>3</strong>
+                  <span>Bedrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>2</strong>
+                  <span>Bathrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>3450</strong>
+                  <span>Square Ft</span>
+                </li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="card-author">
+                  <figure class="author-avatar">
+                    <img src="./assets/images/author.jpg" alt="William Seklo avatar">
+                  </figure>
+                  <div>
+                    <h4 class="author-name">William Seklo</h4>
+                    <span class="author-title">Estate Agents</span>
+                  </div>
+                </div>
+
+                <div class="card-actions">
+                  <button class="card-actions-btn" aria-label="Expand image"><ion-icon name="resize-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Favorite"><ion-icon name="heart-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Share"><ion-icon name="add-circle-outline"></ion-icon></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Property Card 3 -->
+          <div class="property-card">
+            <div class="card-banner">
+              <img src="./assets/images/property-3.jpg" alt="Comfortable Apartment">
+              <span class="card-badge green">FOR RENT</span>
+              <div class="banner-actions">
+                <span class="location">
+                  <ion-icon name="location-outline"></ion-icon>
+                  <span>Belmont Gardens, Chicago</span>
+                </span>
+                <span class="media-count">
+                  <span><ion-icon name="camera-outline"></ion-icon> 4</span>
+                  <span><ion-icon name="film-outline"></ion-icon> 2</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="card-content">
+              <div class="card-price">
+                $34,900<span>/Month</span>
+              </div>
+              <h3 class="card-title">Comfortable Apartment</h3>
+              <p class="card-text">
+                Beautiful Huge 1 Family House In Heart Of Westbury. Newly Renovated With New Wood
+              </p>
+
+              <ul class="card-list">
+                <li class="card-item">
+                  <strong>3</strong>
+                  <span>Bedrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>2</strong>
+                  <span>Bathrooms</span>
+                </li>
+                <li class="card-item">
+                  <strong>3450</strong>
+                  <span>Square Ft</span>
+                </li>
+              </ul>
+
+              <div class="card-footer">
+                <div class="card-author">
+                  <figure class="author-avatar">
+                    <img src="./assets/images/author.jpg" alt="William Seklo avatar">
+                  </figure>
+                  <div>
+                    <h4 class="author-name">William Seklo</h4>
+                    <span class="author-title">Estate Agents</span>
+                  </div>
+                </div>
+
+                <div class="card-actions">
+                  <button class="card-actions-btn" aria-label="Expand image"><ion-icon name="resize-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Favorite"><ion-icon name="heart-outline"></ion-icon></button>
+                  <button class="card-actions-btn" aria-label="Share"><ion-icon name="add-circle-outline"></ion-icon></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="property-slider-nav">
+          <div class="slider-bar"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== BUILDING AMINITIES (FEATURES) SECTION ========== -->
+    <section class="features" id="features">
+      <div class="container">
+
+        <div class="features-badge">
+          <span>Our Aminities</span>
+        </div>
+
+        <h2 class="features-title">Building Aminities</h2>
+
+        <div class="features-list">
+
+          <!-- Amenity 1 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="car-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Parking Space</h3>
+            <button class="card-btn" aria-label="Parking Space Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 2 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="water-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Swimming Pool</h3>
+            <button class="card-btn" aria-label="Swimming Pool Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 3 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="shield-checkmark-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Private Security</h3>
+            <button class="card-btn" aria-label="Private Security Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 4 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="fitness-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Medical Center</h3>
+            <button class="card-btn" aria-label="Medical Center Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 5 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="library-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Library Area</h3>
+            <button class="card-btn" aria-label="Library Area Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 6 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="bed-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">King Size Beds</h3>
+            <button class="card-btn" aria-label="King Size Beds Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 7 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="home-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Smart Homes</h3>
+            <button class="card-btn" aria-label="Smart Homes Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+          <!-- Amenity 8 -->
+          <div class="features-card">
+            <div class="card-icon">
+              <ion-icon name="football-outline"></ion-icon>
+            </div>
+            <h3 class="card-title">Kid’s Playland</h3>
+            <button class="card-btn" aria-label="Kid's Playland Details">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== LEATEST NEWS FEEDS (BLOG) SECTION ========== -->
+    <section class="blog" id="blog">
+      <div class="container">
+
+        <div class="blog-badge">
+          <span>News & Blogs</span>
+        </div>
+
+        <h2 class="blog-title">Leatest News Feeds</h2>
+
+        <div class="blog-list">
+
+          <!-- Blog Card 1 -->
+          <div class="blog-card">
+            <figure class="card-banner">
+              <img src="./assets/images/blog-1.png" alt="The Most Inspiring Interior Design Of 2021">
+            </figure>
+
+            <div class="card-content">
+              <div class="card-meta-list">
+                <span class="card-meta-item">
+                  <ion-icon name="person-outline"></ion-icon>
+                  <span>by: <a href="#">Admin</a></span>
+                </span>
+                <span class="card-meta-item">
+                  <ion-icon name="pricetag-outline"></ion-icon>
+                  <a href="#">Interior</a>
+                </span>
+              </div>
+
+              <h3 class="card-title">
+                <a href="#">The Most Inspiring Interior Design Of 2021</a>
+              </h3>
+
+              <div class="card-footer">
+                <div class="post-date">
+                  <ion-icon name="calendar-outline"></ion-icon>
+                  <time datetime="2022-04-27">Apr 27, 2022</time>
+                </div>
+                <a href="#" class="read-more-btn">READ MORE</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="blog-card">
+            <figure class="card-banner">
+              <img src="./assets/images/blog-2.jpg" alt="Recent Commercial Real Estate Transactions">
+            </figure>
+
+            <div class="card-content">
+              <div class="card-meta-list">
+                <span class="card-meta-item">
+                  <ion-icon name="person-outline"></ion-icon>
+                  <span>by: <a href="#">Admin</a></span>
+                </span>
+                <span class="card-meta-item">
+                  <ion-icon name="pricetag-outline"></ion-icon>
+                  <a href="#">Estate</a>
+                </span>
+              </div>
+
+              <h3 class="card-title">
+                <a href="#">Recent Commercial Real Estate Transactions</a>
+              </h3>
+
+              <div class="card-footer">
+                <div class="post-date">
+                  <ion-icon name="calendar-outline"></ion-icon>
+                  <time datetime="2022-04-27">Apr 27, 2022</time>
+                </div>
+                <a href="#" class="read-more-btn">READ MORE</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Blog Card 3 -->
+          <div class="blog-card">
+            <figure class="card-banner">
+              <img src="./assets/images/blog-3.jpg" alt="Renovating a Living Room? Experts Share Their Secrets">
+            </figure>
+
+            <div class="card-content">
+              <div class="card-meta-list">
+                <span class="card-meta-item">
+                  <ion-icon name="person-outline"></ion-icon>
+                  <span>by: <a href="#">Admin</a></span>
+                </span>
+                <span class="card-meta-item">
+                  <ion-icon name="pricetag-outline"></ion-icon>
+                  <a href="#">Room</a>
+                </span>
+              </div>
+
+              <h3 class="card-title">
+                <a href="#">Renovating a Living Room? Experts Share Their Secrets</a>
+              </h3>
+
+              <div class="card-footer">
+                <div class="post-date">
+                  <ion-icon name="calendar-outline"></ion-icon>
+                  <time datetime="2022-04-27">Apr 27, 2022</time>
+                </div>
+                <a href="#" class="read-more-btn">READ MORE</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

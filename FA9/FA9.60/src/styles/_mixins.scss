@@ -1,0 +1,78 @@
+@use 'variables' as *;
+
+// Flexbox Helpers
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-align {
+  display: flex;
+  align-items: center;
+}
+
+// Button Mixin
+@mixin btn($bg: $orange-soda, $color: $white, $padding: 12px 28px) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: $bg;
+  color: $color;
+  padding: $padding;
+  font-family: $ff-poppins;
+  font-size: $fs-6;
+  font-weight: $fw-600;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: $transition;
+  text-decoration: none;
+
+  &:hover {
+    background-color: $orange-soda-hover;
+    transform: translateY(-2px);
+    box-shadow: $shadow-1;
+  }
+}
+
+// Badge Mixin
+@mixin badge($bg: $seashell, $color: $orange-soda) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: $bg;
+  color: $color;
+  font-family: $ff-poppins;
+  font-size: $fs-6;
+  font-weight: $fw-600;
+  padding: 6px 16px;
+  border-radius: $radius-pill;
+  margin-bottom: 14px;
+}
+
+// Media Query Mixins
+@mixin media-sm {
+  @media (min-width: 576px) { @content; }
+}
+
+@mixin media-md {
+  @media (min-width: 768px) { @content; }
+}
+
+@mixin media-lg {
+  @media (min-width: 992px) { @content; }
+}
+
+@mixin media-xl {
+  @media (min-width: 1200px) { @content; }
+}

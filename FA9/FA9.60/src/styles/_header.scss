@@ -1,0 +1,265 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ========== HEADER TOP ========== */
+.header-top {
+  background-color: $raisin-black-1;
+  color: $white;
+  padding: 10px 0;
+  font-size: $fs-6;
+
+  .container {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  &-list {
+    @include flex-align;
+    gap: 24px;
+    flex-wrap: wrap;
+
+    li {
+      @include flex-align;
+    }
+  }
+
+  &-link {
+    @include flex-align;
+    gap: 8px;
+    color: $white;
+    opacity: 0.9;
+
+    ion-icon, .icon {
+      color: $orange-soda;
+      font-size: 1.1rem;
+    }
+
+    &:hover {
+      color: $orange-soda;
+      opacity: 1;
+    }
+  }
+
+  &-right {
+    @include flex-align;
+    gap: 20px;
+  }
+
+  &-social-list {
+    @include flex-align;
+    gap: 12px;
+
+    a {
+      color: $white;
+      opacity: 0.8;
+      font-size: 1rem;
+      transition: $transition;
+
+      &:hover {
+        color: $orange-soda;
+        opacity: 1;
+      }
+    }
+  }
+
+  &-btn {
+    @include btn($orange-soda, $white, 8px 18px);
+    font-size: $fs-7;
+    border-radius: $radius-sm;
+  }
+}
+
+/* ========== HEADER BOTTOM (NAVBAR) ========== */
+.header-bottom {
+  background-color: $white;
+  padding: 16px 0;
+  box-shadow: $shadow-1;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .container {
+    @include flex-between;
+  }
+
+  .logo {
+    @include flex-align;
+    gap: 10px;
+
+    img {
+      height: 42px;
+      width: auto;
+    }
+  }
+
+  .navbar {
+    &-list {
+      display: none;
+
+      @include media-lg {
+        @include flex-align;
+        gap: 32px;
+      }
+    }
+
+    &-link {
+      color: $dark-jungle-green;
+      font-weight: $fw-600;
+      font-size: $fs-5;
+      padding: 8px 0;
+      position: relative;
+
+      &:hover,
+      &.active {
+        color: $orange-soda;
+      }
+    }
+
+    // Mobile navigation drawer
+    &.active {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 280px;
+      height: 100vh;
+      background-color: $white;
+      padding: 30px 20px;
+      box-shadow: $shadow-2;
+      z-index: 1001;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .navbar-list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+    }
+  }
+
+  .header-actions {
+    @include flex-align;
+    gap: 16px;
+
+    &-btn {
+      width: 40px;
+      height: 40px;
+      @include flex-center;
+      border-radius: $radius-sm;
+      background-color: $seashell;
+      color: $dark-jungle-green;
+      font-size: 1.2rem;
+      transition: $transition;
+
+      &:hover {
+        background-color: $orange-soda;
+        color: $white;
+      }
+    }
+
+    .nav-toggle-btn {
+      display: flex;
+
+      @include media-lg {
+        display: none;
+      }
+    }
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: $transition;
+
+  &.active {
+    opacity: 1;
+    pointer-events: all;
+  }
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  background-color: $alice-blue;
+  padding: 60px 0 80px;
+
+  @include media-lg {
+    padding: 80px 0 100px;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+
+    @include media-lg {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 60px;
+    }
+  }
+
+  &-content {
+    flex: 1;
+    max-width: 580px;
+  }
+
+  &-badge {
+    @include badge($seashell, $orange-soda);
+
+    ion-icon, .icon {
+      font-size: 1.1rem;
+    }
+  }
+
+  &-title {
+    color: $dark-jungle-green;
+    font-size: 2.2rem;
+    font-weight: $fw-700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+
+    @include media-md {
+      font-size: 2.8rem;
+    }
+
+    @include media-lg {
+      font-size: 3.4rem;
+    }
+  }
+
+  &-text {
+    color: $cadet;
+    font-size: $fs-5;
+    line-height: 1.7;
+    border-left: 3px solid $cadet;
+    padding-left: 18px;
+    margin-bottom: 32px;
+  }
+
+  &-btn {
+    @include btn($orange-soda, $white, 16px 36px);
+    font-size: $fs-5;
+    border-radius: $radius-sm;
+  }
+
+  &-banner {
+    flex: 1;
+    max-width: 540px;
+    display: flex;
+    justify-content: center;
+
+    img {
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.08));
+    }
+  }
+}
