@@ -1,0 +1,200 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ========== CTA FLOATING BANNER ========== */
+.cta {
+  background-color: $white;
+  position: relative;
+  z-index: 10;
+  margin-bottom: -70px;
+
+  &-card {
+    background-color: $orange-soda;
+    border-radius: $radius-md;
+    padding: 40px 30px;
+    box-shadow: $shadow-2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+
+    @include media-md {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 60px;
+    }
+  }
+
+  &-title {
+    color: $white;
+    font-size: 1.8rem;
+    font-weight: $fw-700;
+    margin-bottom: 8px;
+
+    @include media-md {
+      font-size: 2.2rem;
+    }
+  }
+
+  &-text {
+    color: rgba($white, 0.9);
+    font-size: $fs-5;
+  }
+
+  &-btn {
+    background-color: $white;
+    color: $dark-jungle-green;
+    padding: 16px 32px;
+    font-family: $ff-poppins;
+    font-size: $fs-6;
+    font-weight: $fw-600;
+    border-radius: $radius-sm;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: $transition;
+    flex-shrink: 0;
+
+    ion-icon {
+      font-size: 1.1rem;
+      transition: $transition;
+    }
+
+    &:hover {
+      background-color: $dark-jungle-green;
+      color: $white;
+      transform: translateY(-2px);
+      box-shadow: $shadow-1;
+
+      ion-icon {
+        transform: translateX(4px);
+      }
+    }
+  }
+}
+
+/* ========== FOOTER MAIN ========== */
+.footer {
+  background-color: $raisin-black-1;
+  color: $white;
+  padding-top: 140px;
+  position: relative;
+
+  &-top {
+    padding-bottom: 60px;
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+
+      @include media-md {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include media-lg {
+        grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      }
+    }
+  }
+
+  &-brand {
+    .logo {
+      display: inline-block;
+      margin-bottom: 20px;
+
+      img {
+        height: 42px;
+        width: auto;
+      }
+    }
+
+    .footer-text {
+      color: rgba($white, 0.7);
+      font-size: $fs-6;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      max-width: 320px;
+    }
+
+    .contact-list {
+      margin-bottom: 24px;
+
+      .contact-item {
+        @include flex-align;
+        gap: 10px;
+        color: rgba($white, 0.8);
+        font-size: $fs-6;
+        margin-bottom: 12px;
+
+        ion-icon {
+          color: $orange-soda;
+          font-size: 1.1rem;
+          flex-shrink: 0;
+        }
+
+        a:hover {
+          color: $orange-soda;
+        }
+      }
+    }
+
+    .social-list {
+      @include flex-align;
+      gap: 12px;
+
+      .social-link {
+        width: 36px;
+        height: 36px;
+        border-radius: $radius-pill;
+        background-color: rgba($white, 0.08);
+        color: $white;
+        @include flex-center;
+        font-size: 1rem;
+        transition: $transition;
+
+        &:hover {
+          background-color: $orange-soda;
+          transform: translateY(-2px);
+        }
+      }
+    }
+  }
+
+  &-list-title {
+    color: $white;
+    font-size: 1.25rem;
+    font-weight: $fw-700;
+    margin-bottom: 24px;
+  }
+
+  &-list {
+    li {
+      margin-bottom: 12px;
+    }
+
+    .footer-link {
+      color: rgba($white, 0.7);
+      font-size: $fs-6;
+      transition: $transition;
+
+      &:hover {
+        color: $orange-soda;
+        padding-left: 4px;
+      }
+    }
+  }
+
+  /* ========== FOOTER BOTTOM (COPYRIGHT) ========== */
+  &-bottom {
+    border-top: 1px solid rgba($white, 0.08);
+    padding: 24px 0;
+    text-align: center;
+
+    .copyright {
+      color: rgba($white, 0.6);
+      font-size: $fs-6;
+    }
+  }
+}
