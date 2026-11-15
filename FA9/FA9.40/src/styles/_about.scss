@@ -1,0 +1,150 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ========== ABOUT SECTION ========== */
+.about {
+  padding: $section-padding;
+  background-color: $white;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+
+    @include media-lg {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 70px;
+    }
+  }
+
+  &-banner {
+    position: relative;
+    max-width: 500px;
+    width: 100%;
+
+    // Decorative dotted pattern
+    &::before {
+      content: '';
+      position: absolute;
+      top: -24px;
+      left: -24px;
+      width: 120px;
+      height: 120px;
+      background-image: radial-gradient($orange-soda 2px, transparent 2px);
+      background-size: 14px 14px;
+      z-index: 1;
+      opacity: 0.6;
+    }
+
+    .about-img-main {
+      width: 100%;
+      height: auto;
+      border-radius: $radius-md;
+      box-shadow: $shadow-2;
+      position: relative;
+      z-index: 2;
+    }
+
+    .about-img-sub {
+      position: absolute;
+      bottom: -30px;
+      left: -30px;
+      width: 50%;
+      max-width: 220px;
+      border: 8px solid $white;
+      border-radius: $radius-md;
+      box-shadow: $shadow-2;
+      z-index: 3;
+    }
+  }
+
+  &-content {
+    flex: 1;
+    max-width: 560px;
+  }
+
+  &-badge {
+    @include badge($seashell, $orange-soda);
+  }
+
+  &-title {
+    color: $dark-jungle-green;
+    font-size: 2rem;
+    font-weight: $fw-700;
+    line-height: 1.25;
+    margin-bottom: 20px;
+
+    @include media-md {
+      font-size: 2.5rem;
+    }
+  }
+
+  &-text {
+    color: $cadet;
+    font-size: $fs-5;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+
+  &-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+
+    @include media-sm {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &-item {
+    @include flex-align;
+    gap: 14px;
+
+    .item-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: $radius-pill;
+      background-color: $seashell;
+      color: $orange-soda;
+      @include flex-center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      transition: $transition;
+    }
+
+    .item-text {
+      color: $cadet;
+      font-size: $fs-5;
+      font-weight: $fw-600;
+    }
+
+    &:hover .item-icon {
+      background-color: $orange-soda;
+      color: $white;
+    }
+  }
+
+  &-quote {
+    background-color: $seashell;
+    border-left: 4px solid $orange-soda;
+    padding: 18px 24px;
+    margin-bottom: 32px;
+    border-radius: 0 $radius-sm $radius-sm 0;
+
+    p {
+      color: $cadet;
+      font-size: $fs-5;
+      font-style: italic;
+      line-height: 1.6;
+    }
+  }
+
+  &-btn {
+    @include btn($orange-soda, $white, 14px 32px);
+    font-size: $fs-6;
+    border-radius: $radius-sm;
+  }
+}
