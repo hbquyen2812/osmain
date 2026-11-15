@@ -1,0 +1,96 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ========== BUILDING AMINITIES (FEATURES) ========== */
+.features {
+  padding: $section-padding;
+  background-color: $alice-blue;
+  text-align: center;
+
+  &-badge {
+    @include badge($misty-rose, $orange-soda);
+  }
+
+  &-title {
+    color: $dark-jungle-green;
+    font-size: 2rem;
+    font-weight: $fw-700;
+    margin-bottom: 50px;
+
+    @include media-md {
+      font-size: 2.5rem;
+    }
+  }
+
+  &-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+
+    @include media-sm {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media-lg {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &-card {
+    background-color: $white;
+    padding: 40px 24px 30px;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-card;
+    transition: $transition;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: $shadow-2;
+
+      .card-icon {
+        background-color: $orange-soda;
+        color: $white;
+      }
+
+      .card-btn {
+        background-color: $orange-soda;
+        color: $white;
+      }
+    }
+
+    .card-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: $radius-pill;
+      background-color: $seashell;
+      color: $orange-soda;
+      @include flex-center;
+      font-size: 2.2rem;
+      margin-bottom: 24px;
+      transition: $transition;
+    }
+
+    .card-title {
+      color: $dark-jungle-green;
+      font-size: 1.25rem;
+      font-weight: $fw-700;
+      margin-bottom: 24px;
+    }
+
+    .card-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: $radius-pill;
+      background-color: $cultured-1;
+      color: $dark-jungle-green;
+      @include flex-center;
+      font-size: 1.1rem;
+      transition: $transition;
+      margin-top: auto;
+    }
+  }
+}
