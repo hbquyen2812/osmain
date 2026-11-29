@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA10.60 - Book Manager</title>
+</head>
+<body>
+    <main>
+        <h1>FA10.60 - Book Manager</h1>
+        <section>
+            <h2>Book Details</h2>
+            <form id="book-form">
+                <label>Title
+                    <input id="book-title" type="text" required>
+                </label>
+                <label>Author
+                    <input id="book-author" type="text" required>
+                </label>
+                <button id="save-book" type="submit">Add Book</button>
+                <button id="cancel-edit" type="button" class="secondary" hidden>Cancel</button>
+            </form>
+            <p id="form-message" role="status"></p>
+        </section>
+        <section>
+            <h2>Books</h2>
+            <label>Search by title
+                <input id="search-book" type="search" placeholder="Enter a book title">
+            </label>
+            <ul id="book-list"></ul>
+            <p id="empty-message">No books found.</p>
+        </section>
+    </main>
+</body>
+</html>
