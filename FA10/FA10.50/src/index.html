@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA10.50 - Contact Manager</title>
+</head>
+<body>
+    <main>
+        <h1>FA10.50 - Contact Manager</h1>
+        <section>
+            <h2>Contact Details</h2>
+            <form id="contact-form">
+                <label>Name
+                    <input id="contact-name" type="text" required>
+                </label>
+                <label>Phone
+                    <input id="contact-phone" type="tel" required>
+                </label>
+                <button id="save-contact" type="submit">Add Contact</button>
+                <button id="cancel-edit" type="button" class="secondary" hidden>Cancel</button>
+            </form>
+            <p id="form-message" role="status"></p>
+        </section>
+        <section>
+            <h2>Contacts</h2>
+            <ul id="contact-list"></ul>
+            <p id="empty-message">No contacts yet.</p>
+        </section>
+    </main>
+</body>
+</html>
