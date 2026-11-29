@@ -1,0 +1,16 @@
+TD.40 Math Expression
+Question: https://www.testdome.com/questions/typescript/math-expression/114939
+
+Select answers 3 and 5 (counting from the top).
+
+3. The bracket-pair object can replace the two sets when its keys are used
+   for closing brackets and its values are used for opening brackets.
+5. Numbers and arithmetic operators are ignored, so an expression without
+   brackets is correctly considered balanced.
+
+The function checks bracket balance only. It does not evaluate arithmetic,
+validate the whole expression, or return an explanation for an error.
+It returns immediately when a closing bracket does not match the stack.
+
+Verified on TestDome: 100%.
+Screenshots: result.jpg (full question), answers-result.jpg (answers and score).
