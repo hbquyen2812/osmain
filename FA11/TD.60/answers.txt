@@ -1,0 +1,18 @@
+TD.60 Positionable
+Question: https://www.testdome.com/questions/typescript/positionable/64369
+
+Select answers 2 and 3 (counting from the top).
+
+2. The copied rotate and moveTo methods are available on mover at runtime.
+3. The existing printPosition method remains on MovingObject.
+
+applyMixins copies prototype methods onto the derived class. It does not
+modify Positionable or Rotatable, and an interface cannot replace the
+runtime constructor used by new MovingObject().
+
+For additional TypeScript code that calls the copied methods, declare the
+mixed-in method types, for example through interface declaration merging.
+The helper itself also does not copy constructor field initializers.
+
+Verified on TestDome: 100%.
+Screenshots: result.jpg (full question), answers-result.jpg (answers and score).
