@@ -1,0 +1,14 @@
+TD.50 Uppercase Types
+Question: https://www.testdome.com/questions/typescript/uppercase-types/19743
+
+Select answers 1 and 4 (counting from the top).
+
+1. A variable typed as string has the toUpperCase method.
+4. A variable typed as Object does not declare the toUpperCase method.
+
+The any type disables member checking. The compiler allows both method
+calls on anyType, but does not verify that either method actually exists.
+The toUpper call would fail at runtime for a string value.
+
+Verified on TestDome: 100%.
+Screenshots: result.jpg (full question), answers-result.jpg (answers and score).
