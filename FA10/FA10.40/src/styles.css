@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #253047;
+    background: #f3f5f8;
+    margin: 0;
+    padding: 32px 20px;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #1f467e;
+}
+
+section, .card {
+    background: white;
+    padding: 20px;
+    border: 1px solid #dde3ec;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+form, .actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: end;
+    margin: 16px 0;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input, select, button {
+    font: inherit;
+    padding: 10px 12px;
+    border: 1px solid #b8c4d5;
+    border-radius: 4px;
+    max-width: 100%;
+}
+
+button {
+    background: #245ba0;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #19477f;
+}
+
+button.danger {
+    background: #ad3030;
+}
+
+button.secondary {
+    background: #52627a;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li, .student, .result, .course, .product, .order, .customer, .project, .task, .employee {
+    padding: 12px;
+    margin: 10px 0;
+    background: #f8faff;
+    border: 1px solid #dde3ec;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+li > span {
+    flex: 1;
+}
+
+.completed .todo-text {
+    text-decoration: line-through;
+    color: #68758a;
+}
+
+.success {
+    color: #18703d;
+}
+
+.error {
+    color: #ad3030;
+}
+
+#form-message {
+    min-height: 1.2em;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    form label, form > button {
+        width: 100%;
+    }
+}
