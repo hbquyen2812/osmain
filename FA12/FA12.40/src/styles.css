@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #212529;
+    margin: 0;
+}
+
+main { max-width: 1440px; }
+h1 { font-size: 2rem; }
+th { text-align: center; vertical-align: middle; }
+td { overflow-wrap: anywhere; }
+.actions { white-space: nowrap; }
+#message { min-height: 1.5em; }
+.table { min-width: 850px; }
+[hidden] { display: none !important; }
+button:disabled { cursor: wait; }
+
+@media (max-width: 600px) {
+    h1 { font-size: 1.5rem; }
+}
+
+#order-table thead { --bs-table-bg: #5b9bd5; --bs-table-color: white; }
+#order-table { --bs-table-striped-bg: #e9eff7; }
+#food-list .food-row { display: flex; gap: 12px; align-items: center; margin: 12px 0; }
+#food-list label { flex: 1; }
+#food-list input { width: 100px; }
+#order-details { white-space: pre-wrap; overflow-wrap: anywhere; }

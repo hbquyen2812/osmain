@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA12.40 - CRUD Orders</title>
+</head>
+<body>
+    <main class="container-fluid py-4">
+        <h1 class="text-center mb-4">DANH SÁCH ĐƠN HÀNG</h1>
+        <div class="d-flex gap-2 mb-3"><button id="add-order" type="button" class="btn btn-success" disabled>Thêm đơn hàng</button><button id="reload-orders" type="button" class="btn btn-secondary">Tải lại</button></div>
+        <p id="message" role="status" aria-live="polite"></p>
+        <div class="table-responsive">
+            <table id="order-table" class="table table-bordered table-striped align-middle">
+                <thead><tr><th>STT</th><th>Mã đơn hàng</th><th>Họ và tên</th><th>Payment Method</th><th>Số lượng sản phẩm</th><th>Tổng tiền chưa giảm</th><th>Ngày đặt hàng</th><th>Action</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </main>
+    <div class="modal fade" id="order-modal" tabindex="-1" aria-labelledby="order-modal-title" aria-hidden="true">
+        <div class="modal-dialog modal-lg"><div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title fs-5" id="order-modal-title">Thêm đơn hàng</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+            <form id="order-form">
+                <div class="modal-body">
+                    <p id="form-message" class="text-danger" role="alert"></p>
+                    <fieldset id="order-fields">
+                        <div class="row">
+                            <div class="col-sm-6 mb-3"><label for="first-name" class="form-label">Họ và tên đệm</label><input id="first-name" class="form-control" required></div>
+                            <div class="col-sm-6 mb-3"><label for="last-name" class="form-label">Tên</label><input id="last-name" class="form-control" required></div>
+                        </div>
+                        <div class="mb-3"><label for="email" class="form-label">Email</label><input id="email" type="email" class="form-control" required></div>
+                        <div class="mb-3"><label for="phone" class="form-label">Số điện thoại</label><input id="phone" type="tel" class="form-control" required></div>
+                        <div class="mb-3"><label for="address" class="form-label">Địa chỉ</label><input id="address" class="form-control" required></div>
+                        <div class="mb-3"><label for="payment-method" class="form-label">Payment Method</label><select id="payment-method" class="form-select"><option value="Paypal">Paypal</option><option value="BankTransfer">BankTransfer</option><option value="CreditCard">CreditCard</option></select></div>
+                        <fieldset id="food-fields" aria-labelledby="food-title"><h3 class="fs-6" id="food-title">Chọn món và số lượng</h3><div id="food-list"></div></fieldset>
+                        <p id="edit-note" hidden>Chỉnh sửa thông tin khách hàng và phương thức thanh toán.</p>
+                    </fieldset>
+                </div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button id="save-order" type="submit" class="btn btn-primary">Lưu đơn hàng</button></div>
+            </form>
+        </div></div>
+    </div>
+    <div class="modal fade" id="detail-modal" tabindex="-1" aria-labelledby="detail-title" aria-hidden="true">
+        <div class="modal-dialog modal-lg"><div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title fs-5" id="detail-title">Chi tiết đơn hàng</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+            <div class="modal-body"><dl id="order-info" class="row"></dl><div class="table-responsive"><table class="table table-bordered"><thead><tr><th>Mã món</th><th>Món ăn</th><th>Đơn giá</th><th>Số lượng</th><th>Thành tiền</th></tr></thead><tbody id="order-items"></tbody></table></div><p id="order-total" class="fw-bold"></p></div>
+            <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button></div>
+        </div></div>
+    </div>
+    <div class="modal fade" id="delete-modal" tabindex="-1" aria-labelledby="delete-title" aria-hidden="true">
+        <div class="modal-dialog"><div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title fs-5" id="delete-title">Xác nhận xóa đơn hàng</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+            <div class="modal-body"><p id="delete-text"></p><p id="delete-message" class="text-danger" role="alert"></p></div>
+            <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button id="confirm-delete" type="button" class="btn btn-danger">Xác nhận xóa</button></div>
+        </div></div>
+    </div>
+</body>
+</html>
