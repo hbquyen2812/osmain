@@ -1,6 +1,6 @@
 # Frontend Advanced 12
 
-Mỗi thư mục là một dự án Webpack + TypeScript độc lập, tiếp nối cấu trúc FA10 và FA11.
+Các thư mục FA12.xx là các dự án Webpack + TypeScript độc lập, tiếp nối cấu trúc FA10 và FA11. Các bài luyện tập TestDome phần 2 được lưu riêng trong TD.70 đến TD.110.
 
 | Bài | Nội dung |
 | --- | --- |
@@ -22,6 +22,30 @@ npm start
 ```
 
 Mở http://localhost:9000. Chạy từng bài một vì các bài dùng chung cổng 9000.
+
+## TestDome - Part 2
+
+| Bài | Nội dung |
+| --- | --- |
+| [TD.70](https://www.testdome.com/questions/typescript/color-type/116907) | Color Type: tuple, array và type erasure |
+| [TD.80](https://www.testdome.com/questions/typescript/permission-enum/116909) | Permission Enum: kết hợp quyền bằng bit flags |
+| [TD.90](https://www.testdome.com/questions/typescript/malware-analysis/108078) | Malware Analysis: sliding window, so sánh trên mảng gốc |
+| [TD.100](https://www.testdome.com/questions/typescript/circle-inheritance/116910) | Circle Inheritance: kế thừa và gọi constructor cha |
+| [TD.110](https://www.testdome.com/questions/typescript/check-digit/116908) | Check Digit: cộng chữ số đến khi còn một chữ số |
+
+TD.70 có `answers.txt` và ảnh các đáp án đã chọn. Các bài còn lại có `index.ts` để chạy trên TestDome. Ảnh kết quả của từng bài được lưu tại `result.jpg` trong thư mục tương ứng.
+
+Riêng TD.110, `index.ts` giữ kiểu trả về `number` theo slide và mã khởi đầu của đề. Bộ test TestDome hiện so sánh cùng một kết quả với cả số và chuỗi, khiến kiểu trả về chỉ là `number` hoặc chỉ là `string` đều gặp lỗi TS2367 khi biên dịch bộ test. Khi chạy trên TestDome, dùng `TD.110/testdome.ts`; bản này khai báo `number | string` để tương thích với bộ test, còn giá trị thực tế vẫn là số. Ảnh `TD.110/result.jpg` ghi nhận kết quả của bản tương thích này.
+
+Đã xác minh cả 5 bài đạt 100% trên TestDome; 4 bài code đều qua 4/4 test, trong đó TD.110 dùng bản `testdome.ts`.
+
+Kiểm tra kiểu dữ liệu sau khi cài dependency của FA12.10:
+
+```sh
+cd FA12/FA12.10
+npx tsc --strict --noEmit --target ES2017 ../TD.80/index.ts ../TD.90/index.ts ../TD.100/index.ts ../TD.110/index.ts
+npx tsc --strict --noEmit --target ES2017 ../TD.110/testdome.ts
+```
 
 ## API
 
