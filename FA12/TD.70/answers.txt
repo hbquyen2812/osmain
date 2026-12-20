@@ -1,0 +1,15 @@
+TD.70 Color Type
+Question: https://www.testdome.com/questions/typescript/color-type/116907
+
+Select answers 2, 3 and 4 (counting from the top).
+
+2. ColorType names a tuple type.
+3. Type annotations are erased; all three values are JavaScript arrays.
+4. The tuple declares the types at four known positions.
+
+The variables remain mutable. Their push methods accept string or number,
+not arbitrary types such as boolean. The inferred type of blue is
+(string | number)[], while red and green have the same tuple type.
+
+Verified on TestDome: 100%.
+Screenshots: result.jpg (full question), answers-result.jpg (answers and score).
