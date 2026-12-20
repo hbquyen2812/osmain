@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #212529;
+    margin: 0;
+}
+
+main { max-width: 1440px; }
+h1 { font-size: 2rem; }
+th { text-align: center; vertical-align: middle; }
+td { overflow-wrap: anywhere; }
+.actions { white-space: nowrap; }
+#message { min-height: 1.5em; }
+.table { min-width: 850px; }
+[hidden] { display: none !important; }
+button:disabled { cursor: wait; }
+
+@media (max-width: 600px) {
+    h1 { font-size: 1.5rem; }
+}

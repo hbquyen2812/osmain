@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FA12.30 - CRUD Users</title>
+</head>
+<body>
+    <main class="container-fluid py-4">
+        <h1 class="text-center mb-4">Danh sách người dùng đăng ký</h1>
+        <div class="d-flex gap-2 mb-3">
+            <button id="add-user" type="button" class="btn btn-success">Thêm user</button>
+            <button id="reload-users" type="button" class="btn btn-secondary">Tải lại</button>
+        </div>
+        <p id="message" role="status" aria-live="polite"></p>
+        <div class="table-responsive">
+            <table id="user-table" class="table table-bordered table-striped align-middle">
+                <thead><tr><th>Id</th><th>Firstname</th><th>Lastname</th><th>Country</th><th>Subject</th><th>Customer Type</th><th>Register Status</th><th>Action</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </main>
+    <div class="modal fade" id="user-modal" tabindex="-1" aria-labelledby="user-modal-title" aria-hidden="true">
+        <div class="modal-dialog"><div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title fs-5" id="user-modal-title">Thêm user</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+            <form id="user-form">
+                <div class="modal-body">
+                    <p id="form-message" class="text-danger" role="alert"></p>
+                    <fieldset id="user-fields">
+                        <div class="mb-3"><label for="firstname" class="form-label">Firstname</label><input id="firstname" class="form-control" required></div>
+                        <div class="mb-3"><label for="lastname" class="form-label">Lastname</label><input id="lastname" class="form-control" required></div>
+                        <div class="mb-3"><label for="country" class="form-label">Country</label><input id="country" class="form-control" required></div>
+                        <div class="mb-3"><label for="subject" class="form-label">Subject</label><input id="subject" class="form-control" required></div>
+                        <div class="mb-3"><label for="customer-type" class="form-label">Customer Type</label><select id="customer-type" class="form-select"><option value="standard">Standard</option><option value="premium">Premium</option><option value="gold">Gold</option></select></div>
+                        <div id="status-field" class="mb-3"><label for="register-status" class="form-label">Register Status</label><select id="register-status" class="form-select"><option value="new">New</option><option value="accepted">Accepted</option><option value="denied">Denied</option></select></div>
+                    </fieldset>
+                </div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button id="save-user" type="submit" class="btn btn-primary">Lưu user</button></div>
+            </form>
+        </div></div>
+    </div>
+    <div class="modal fade" id="delete-modal" tabindex="-1" aria-labelledby="delete-title" aria-hidden="true">
+        <div class="modal-dialog"><div class="modal-content">
+            <div class="modal-header"><h2 class="modal-title fs-5" id="delete-title">Xác nhận xóa user</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+            <div class="modal-body"><p id="delete-text"></p><p id="delete-message" class="text-danger" role="alert"></p></div>
+            <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button id="confirm-delete" type="button" class="btn btn-danger">Xác nhận xóa</button></div>
+        </div></div>
+    </div>
+</body>
+</html>
