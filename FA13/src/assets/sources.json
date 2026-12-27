@@ -148,5 +148,15 @@
       800,
       800
     ]
+  },
+  {
+    "file": "facilities.jpg",
+    "source": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=80",
+    "provider": "Unsplash",
+    "bytes": 134618,
+    "size": [
+      1000,
+      667
+    ]
   }
 ]
