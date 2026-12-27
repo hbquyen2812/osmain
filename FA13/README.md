@@ -24,7 +24,7 @@ Bản production ở `dist/`. Webpack đóng gói SASS, JavaScript, ảnh và fo
 | --- | --- | --- |
 | FA13.10 | Header và hero | Hoàn thành |
 | FA13.20 | About us | Hoàn thành |
-| FA13.30 | Our Main Focus và thống kê | Chưa triển khai |
+| FA13.30 | Our Main Focus và thống kê | Hoàn thành |
 | FA13.40 | Our Growing Agents và Become An Agent | Chưa triển khai |
 | FA13.50 | We Bring Dream Homes To Reality | Chưa triển khai |
 | FA13.60 | What Our Customers Says | Chưa triển khai |
