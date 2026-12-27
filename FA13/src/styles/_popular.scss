@@ -1,0 +1,50 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.popular-cards { @include columns(3, 32px); }
+.popular-card { box-shadow: $shadow; background: $white; }
+.popular-photo {
+    position: relative;
+    img { width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; }
+    figcaption { position: absolute; top: 14px; right: 0; padding: 4px 12px; background: $primary; color: $white; font-size: 12px; }
+}
+.popular-body {
+    padding: 26px 32px;
+    h3 { font-size: 20px; font-weight: 500; margin-top: 8px; }
+}
+.popular-price { padding: 0; border: 0; color: $heading; background: none; font-size: 24px; font-weight: 500; line-height: 1.3; &:hover { color: $primary; text-decoration: underline; text-underline-offset: 6px; } }
+.popular-card:first-child .popular-price { color: $primary; text-decoration: underline; text-underline-offset: 6px; }
+.popular-address { color: $muted; font-size: 13px; margin-top: 12px; }
+.popular-features {
+    display: flex;
+    gap: 18px;
+    margin: 18px 0 24px;
+    color: #404040;
+    font-size: 14px;
+    li { display: flex; gap: 5px; align-items: center; }
+    .icon { color: $muted; width: 22px; height: 22px; }
+}
+.popular-agent {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+    h4 { font-size: 17px; font-weight: 400; margin: 0; color: $text; }
+    p { color: $muted; font-size: 13px; margin-top: 3px; }
+}
+.partner-band { padding: 54px 0; background: #f5f5f5; }
+.partner-list { @include flex-between; flex-wrap: wrap; gap: 32px; }
+.partner-brand {
+    display: flex;
+    flex: 1;
+    min-width: 145px;
+    flex-direction: column;
+    align-items: center;
+    color: #bfc2c5;
+    text-align: center;
+    .icon { width: 64px; height: 64px; margin-bottom: 8px; stroke-width: 1; }
+    strong { font-size: 23px; font-weight: 900; line-height: 1.1; white-space: nowrap; }
+    span { font-size: 8px; letter-spacing: 4px; margin-top: 5px; }
+}
+@include down(1023px) { .popular-cards { @include columns(2, 28px); } .partner-list { justify-content: center; } .partner-brand { flex: 0 0 25%; } }
+@include down(639px) { .popular-cards { @include columns(1, 24px); max-width: 420px; margin-inline: auto; } .partner-brand { flex: 0 0 calc(50% - 16px); min-width: 0; strong { font-size: 19px; } span { letter-spacing: 2px; } } }
