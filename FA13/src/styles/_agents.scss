@@ -1,0 +1,61 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.agent-cards { @include columns(4, 30px); }
+.agent-card {
+    padding: 24px;
+    background: $white;
+    box-shadow: $shadow;
+    h3 { color: $text; font-size: 22px; font-weight: 500; margin: 18px 0 6px; }
+    p { color: $muted; margin-bottom: 14px; }
+    &:hover h3 { color: $primary; }
+}
+.agent-photo {
+    position: relative;
+    img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 28%; }
+    figcaption { position: absolute; bottom: 8px; left: 0; padding: 2px 8px; color: $primary; background: rgba(255,255,255,.9); font-size: 14px; }
+}
+.agent-phone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: $muted;
+    font-size: 14px;
+    .icon { width: 18px; height: 18px; color: $primary; }
+    &:hover { color: $primary; }
+}
+.agent-banner {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 140px;
+    padding: 54px 60px;
+    background: $pale;
+    h3 { font-size: 40px; font-weight: 500; color: #292929; margin-bottom: 14px; }
+    p { color: $muted; font-size: 23px; }
+    .button { margin-left: auto; flex-shrink: 0; min-width: 170px; }
+}
+.agent-banner-icon {
+    @include flex-center;
+    flex-shrink: 0;
+    width: 84px;
+    height: 84px;
+    background: $white;
+    color: $primary;
+    border-radius: 50%;
+    .icon { width: 48px; height: 48px; }
+}
+@include down(1199px) {
+    .agent-cards { @include columns(4, 20px); }
+    .agent-card { padding: 16px; }
+    .agent-banner { padding: 40px; h3 { font-size: 34px; } p { font-size: 18px; } }
+}
+@include down(1023px) {
+    .agent-cards { @include columns(2, 28px); }
+    .agent-banner { flex-wrap: wrap; margin-top: 90px; gap: 24px; .button { margin-left: 108px; } }
+}
+@include down(575px) {
+    .agent-cards { @include columns(1, 28px); max-width: 380px; margin-inline: auto; }
+    .agent-card { padding: 22px; }
+    .agent-banner { align-items: flex-start; flex-direction: column; margin-top: 64px; padding: 30px 26px; h3 { font-size: 30px; } .button { margin-left: 0; width: 100%; } }
+}
