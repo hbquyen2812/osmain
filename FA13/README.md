@@ -27,7 +27,7 @@ Bản production ở `dist/`. Webpack đóng gói SASS, JavaScript, ảnh và fo
 | FA13.30 | Our Main Focus và thống kê | Hoàn thành |
 | FA13.40 | Our Growing Agents và Become An Agent | Hoàn thành |
 | FA13.50 | We Bring Dream Homes To Reality | Hoàn thành |
-| FA13.60 | What Our Customers Says | Chưa triển khai |
+| FA13.60 | What Our Customers Says | Hoàn thành |
 | FA13.70 | Our Popular Properties và đối tác | Chưa triển khai |
 | FA13.80 | The Experts In Local And International Property | Chưa triển khai |
 | FA13.90 | Leatest News Feeds | Chưa triển khai |

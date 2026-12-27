@@ -2,3 +2,4 @@ import "./styles/styles.scss";
 import "./scripts/dialog";
 import "./scripts/header";
 import "./scripts/properties";
+import "./scripts/testimonials";
