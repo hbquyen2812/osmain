@@ -1,0 +1,43 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.news { padding-top: 70px; }
+.news-cards { @include columns(3, 38px); row-gap: 56px; }
+.news-card { display: flex; flex-direction: column; background: $white; box-shadow: $shadow; }
+.news-photo {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: $surface;
+    overflow: hidden;
+    img { width: 100%; height: auto; aspect-ratio: 1.43; object-fit: cover; transition: transform $transition; }
+    &:hover img { transform: scale(1.035); }
+}
+.news-body { display: flex; flex: 1; flex-direction: column; padding: 28px; }
+.news-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    color: $muted;
+    font-size: 13px;
+    margin-bottom: 24px;
+    span { display: flex; align-items: center; gap: 7px; }
+    .icon { width: 15px; height: 15px; color: $primary; }
+}
+.news-title { padding: 0; border: 0; color: $text; background: none; font-size: 23px; font-weight: 500; line-height: 1.45; text-align: left; &:hover { color: $primary; } }
+.news-footer {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 24px;
+    margin-top: 24px;
+    border-top: 1px solid $line;
+    font-size: 12px;
+    time { display: flex; align-items: center; gap: 7px; color: $muted; }
+    time .icon { width: 16px; height: 16px; color: $primary; }
+}
+.news-body h3 { flex: 1; }
+.news-view-all { text-align: center; margin-top: 56px; .button { color: $muted; font-size: 14px; min-height: 46px; padding-inline: 28px; } .button:hover { color: $white; } .icon { width: 16px; height: 16px; } }
+#news-dialog-body p { line-height: 1.8; }
+@include down(1023px) { .news-cards { @include columns(2, 28px); row-gap: 38px; } }
+@include down(639px) { .news-cards { @include columns(1, 30px); max-width: 420px; margin-inline: auto; } .news-title { font-size: 22px; } }

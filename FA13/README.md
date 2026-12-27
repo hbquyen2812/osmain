@@ -30,7 +30,7 @@ Bản production ở `dist/`. Webpack đóng gói SASS, JavaScript, ảnh và fo
 | FA13.60 | What Our Customers Says | Hoàn thành |
 | FA13.70 | Our Popular Properties và đối tác | Hoàn thành |
 | FA13.80 | The Experts In Local And International Property | Hoàn thành |
-| FA13.90 | Leatest News Feeds | Chưa triển khai |
+| FA13.90 | Leatest News Feeds | Hoàn thành |
 | FA13.100 | Newsletter và Footer | Chưa triển khai |
 
 ## Cấu trúc
