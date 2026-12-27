@@ -1,0 +1,12 @@
+[
+  {
+    "file": "hero.jpg",
+    "source": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80",
+    "provider": "Unsplash",
+    "bytes": 215963,
+    "size": [
+      1000,
+      667
+    ]
+  }
+]

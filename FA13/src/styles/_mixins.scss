@@ -1,0 +1,29 @@
+@use "variables" as *;
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin columns($count, $gap: 30px) {
+    $total-gap: ($count - 1) * $gap;
+    display: flex;
+    flex-wrap: wrap;
+    gap: $gap;
+
+    > * {
+        flex: 0 0 calc((100% - #{$total-gap}) / #{$count});
+        min-width: 0;
+    }
+}
+
+@mixin down($width) {
+    @media (max-width: $width) { @content; }
+}
