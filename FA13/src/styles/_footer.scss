@@ -1,0 +1,84 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.newsletter { padding: 60px 0; background: $primary; color: $white; }
+.newsletter-row { display: flex; align-items: center; gap: 60px; }
+.newsletter-copy {
+    flex: 1;
+    h2 { color: $white; font-size: 38px; font-weight: 500; letter-spacing: 0; margin-bottom: 14px; }
+    p { font-size: 16px; }
+}
+.newsletter-form-wrap { flex: 1.05; min-width: 0; }
+.newsletter-form {
+    display: flex;
+    align-items: stretch;
+    input { flex: 1; min-width: 0; width: 100%; min-height: 68px; padding: 18px 24px; border: 0; border-radius: 7px 0 0 7px; background: $white; color: $heading; font-size: 15px; }
+    input::placeholder { color: #aaa; }
+    button { flex-shrink: 0; padding: 18px 28px; border: 0; border-radius: 0 7px 7px 0; color: $white; background: $heading; font-size: 15px; font-weight: 500; letter-spacing: .5px; }
+    button:hover { background: #183b54; }
+}
+.newsletter-message { color: $white; font-size: 14px; margin-top: 10px; line-height: 1.5; &:empty { display: none; } }
+.footer { padding-top: 86px; background: $heading; color: $white; }
+.footer-columns { display: flex; gap: 65px; }
+.footer-about {
+    flex: 1.5;
+    min-width: 0;
+    > p { max-width: 340px; margin: 38px 0 24px; line-height: 1.8; }
+}
+.brand--light { color: $white; font-size: 32px; }
+.footer-column {
+    flex: 1;
+    min-width: 0;
+    h3 { font-size: 23px; font-weight: 500; margin: 18px 0 30px; }
+    li + li { margin-top: 18px; }
+    a, button { font-size: 16px; }
+    a:hover, button:hover { color: #8fbdff; }
+}
+.footer button { color: inherit; background: none; border: 0; padding: 0; text-align: left; }
+.footer a:focus-visible, .footer button:focus-visible { outline-color: $white; }
+.footer-social {
+    display: flex;
+    gap: 14px;
+    a { @include flex-center; width: 34px; height: 34px; border-radius: 50%; color: $white; background: $primary; font-size: 24px; font-weight: 700; }
+    a:hover { background: $primary-dark; }
+    .icon, svg { width: 21px; height: 21px; }
+    svg:not(.icon) { fill: currentColor; }
+    .social-linkedin { font-size: 17px; }
+}
+.footer-contact {
+    flex: 1.25;
+    address { display: flex; flex-direction: column; gap: 23px; }
+    address p, address a { display: flex; gap: 16px; align-items: flex-start; }
+    .icon { margin-top: 3px; width: 23px; height: 23px; }
+    span { overflow-wrap: anywhere; }
+}
+.footer-bottom {
+    @include flex-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 100px;
+    padding: 30px 0;
+    border-top: 1px solid rgba(255,255,255,.35);
+    font-size: 13px;
+    > div { display: flex; align-items: center; gap: 24px; }
+    button { font-size: 13px; }
+}
+@include down(1199px) { .footer-columns { gap: 38px; } .newsletter-row { gap: 38px; } .newsletter-copy h2 { font-size: 34px; } }
+@include down(1023px) {
+    .newsletter-row { align-items: stretch; flex-direction: column; gap: 26px; }
+    .newsletter-form-wrap { max-width: 660px; width: 100%; }
+    .footer-columns { @include columns(2, 44px); }
+    .footer-about > p { margin-top: 24px; }
+    .footer-column h3 { margin-top: 0; }
+    .footer-bottom { margin-top: 70px; }
+}
+@include down(575px) {
+    .newsletter { padding: 44px 0; }
+    .newsletter-copy h2 { font-size: 30px; }
+    .newsletter-form input { min-height: 58px; padding: 16px; font-size: 13px; }
+    .newsletter-form button { padding: 16px; font-size: 12px; }
+    .footer { padding-top: 58px; }
+    .footer-columns { @include columns(1, 38px); }
+    .footer-bottom { align-items: flex-start; flex-direction: column; margin-top: 58px; }
+    .footer-bottom > div { gap: 18px; }
+}

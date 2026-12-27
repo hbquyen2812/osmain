@@ -423,8 +423,50 @@
                 <div class="news-view-all"><button class="button button--outline button--small" id="view-all-news" type="button" aria-expanded="false" aria-controls="news-card-7 news-card-8 news-card-9"><span id="view-all-label">View All</span><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></button></div>
             </div>
         </section>
-        <!-- NEXT SECTION -->
     </main>
+    <!-- FA13.100 - Newsletter and footer -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="container newsletter-row">
+            <div class="newsletter-copy"><h2 id="newsletter-title">Join Our Newsletter Now</h2><p>Register now to get updates on promotions...</p></div>
+            <div class="newsletter-form-wrap">
+                <form id="newsletter-form" class="newsletter-form">
+                    <label class="sr-only" for="newsletter-email">Your email address</label>
+                    <input id="newsletter-email" type="email" placeholder="Enter Your Email To Subscribe..." autocomplete="email" required>
+                    <button type="submit">SUBSCRIBE</button>
+                </form>
+                <p id="newsletter-message" class="newsletter-message" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-about">
+                    <a class="brand brand--light" href="#home" aria-label="Houzing home"><svg viewBox="0 0 48 58" aria-hidden="true" focusable="false"><path d="M8 35H2V24C2 12 11 3 23 3s21 9 21 21c0 8-4 13-10 19L23 55 6 38h28"/><path d="M12 30V18l11-7 11 7v12H12Z"/></svg><span>Houzing</span></a>
+                    <p>Lorem Ipsum Is Simply Dummy Text Of The And Typesetting Industry. Lorem Ipsum Is Dummy Text Of The Printing.</p>
+                    <div class="footer-social">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><span aria-hidden="true">f</span></a>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="social-linkedin" aria-hidden="true">in</span></a>
+                            <a href="https://www.twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6a7 7 0 0 1-2 .7 3 3 0 0 0-5 2A9 9 0 0 1 4 4s-2 6 4 9a8 8 0 0 1-5 2c7 4 15 0 15-7a5 5 0 0 0 2-2Z"/></svg></a>
+                        </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#news">Blog</a></li><li><button type="button" data-info="faq">FAQ</button></li><li><a href="#services">Services</a></li></ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul><li><button type="button" data-info="wishlist">Wish List</button></li><li><button type="button" data-info="login">Login</button></li><li><button type="button" data-contact="Submit a property request">Submit a Request</button></li><li><button type="button" data-contact="Book an appointment">Appointment</button></li><li><a href="#featured" data-search-type="all">Promotional Offers</a></li></ul>
+                </div>
+                <div class="footer-column footer-contact">
+                    <h3>Contact</h3>
+                    <address><p><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg><span>124 Brooklyn, New York<br>United States</span></p><a href="tel:+11234567890"><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-phone"></use></svg><span>+11 2 3456 7890</span></a><a href="mailto:info@houzing.com"><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-mail"></use></svg><span>info@houzing.com</span></a></address>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; Copyright Medin 2022 All Right Reserved.</p><div><button type="button" data-info="terms">Terms Of Use</button><span aria-hidden="true">|</span><button type="button" data-info="privacy">Privacy Policy</button></div></div>
+        </div>
+    </footer>
     <dialog class="dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
         <button class="dialog-close" type="button" data-close-dialog aria-label="Close contact dialog"><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg></button>
         <span class="eyebrow">Let's talk</span>
@@ -464,6 +506,10 @@
         <div id="news-dialog-body"></div>
         <button class="button" type="button" data-contact="Talk to a Houzing agent">Talk to an agent</button>
     </dialog>
-    <!-- MORE DIALOGS -->
+    <dialog class="dialog" id="info-dialog" aria-labelledby="info-dialog-title">
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close information dialog"><svg class="icon " aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg></button>
+        <h2 id="info-dialog-title"></h2>
+        <div id="info-dialog-body"></div>
+    </dialog>
 </body>
 </html>
